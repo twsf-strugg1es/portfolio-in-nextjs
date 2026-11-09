@@ -25,7 +25,9 @@ window.SITE = {
     // The big ASCII word in the hero. 4 to 8 letters looks best.
     asciiWord: "TOWSIF",
     role: "Technical Project Coordinator",
-    company: "NS Media",
+    company: "Forward Monkey",
+    // Website shown for the company. Leave "" to render plain text.
+    companyUrl: "https://www.forwardmonkey.com/",
     location: "Dhaka, Bangladesh",
     timezone: "Asia/Dhaka",
     email: "towsif2000@gmail.com",
@@ -44,7 +46,7 @@ window.SITE = {
   ],
 
   hero: {
-    line: "Technical project coordinator at NS Media & Computer Science graduate from BRAC University. Building software, exploring systems, and helping teams ship good products.",
+    line: "Technical project coordinator at Forward Monkey & Computer Science graduate from BRAC University. Building software, exploring systems, and helping teams ship good products.",
     primary: { label: "Say hello", href: "#contact" },
     secondary: { label: "View projects", href: "#work" },
   },
@@ -71,21 +73,10 @@ window.SITE = {
     axisTo: 2027,
     items: [
       {
-        org: "NS Media",
-        role: "Technical Project Coordinator",
-        from: "2026-10",
-        to: null,
-        url: "",
-        points: [
-          "Run delivery between the content, design and engineering teams.",
-          "Own timelines, requirements and release checklists for client projects.",
-        ],
-      },
-      {
         org: "Forward Monkey",
         role: "Project Coordinator",
         from: "2025-10",
-        to: "2026-10",
+        to: null,
         url: "https://www.forwardmonkey.com/",
         points: [
           "Coordinated between clients and development teams to pin down requirements and keep deliverables aligned with user needs.",

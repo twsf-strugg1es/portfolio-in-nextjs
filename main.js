@@ -357,7 +357,7 @@
     const row = (k, v) => h("div", { class: "meta__row" }, h("dt", null, k), h("dd", null, v));
     meta.replaceChildren(
       row("role", S.person.role),
-      row("at", S.person.company),
+      row("at", S.person.companyUrl ? link({ label: S.person.company, href: S.person.companyUrl }) : S.person.company),
       row("based", S.person.location),
       row("status", h("span", null, h("span", { class: "dot", "aria-hidden": "true" }), S.person.status))
     );

@@ -1,6 +1,6 @@
 # Ahmad Farruk Towsif — Portfolio & Sprint Pipeline
 
-> Technical Project Coordinator at NS Media, Dhaka. Turning complex requirements into software that ships on time.
+> Technical Project Coordinator at Forward Monkey (forwardmonkey.com), Dhaka. Turning complex requirements into software that ships on time.
 
 An ultra-fast, responsive portfolio built with a blend of **authentic vintage pixel aesthetic** and **interactive ASCII engine**. Zero build step, zero frameworks, 100% pure web standards.
 
