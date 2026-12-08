@@ -115,7 +115,7 @@ window.SITE = {
         role: "Product owner and backend: scoped the features, wrote the FastAPI services in Python.",
         stack: ["Python", "FastAPI", "React", "SQL"],
         links: [
-          { label: "Live platform", href: "https://fairpaper.netlify.app/" },
+          { label: "Live platform", href: "https://fairpaper.tech/" },
         ],
         media: {
           type: "image",
